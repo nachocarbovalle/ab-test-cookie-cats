@@ -1,0 +1,14 @@
+name: abtest
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - matplotlib
+  - statsmodels
+  - numpy
+  - seaborn
+  - ipykernel
+  - pandas
+  - scipy
+  - jupyter
+prefix: /opt/anaconda3/envs/abtest

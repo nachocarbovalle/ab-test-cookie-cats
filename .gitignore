@@ -1,0 +1,12 @@
+# Data
+data/raw/
+data/processed/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Secrets & OS
+.env
+.DS_Store
